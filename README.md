@@ -1,5 +1,7 @@
 # cell-voice
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 C implementations of speech-to-text (`cell-ear`, running `openai/whisper-tiny.en`) and text-to-speech (`cell-speak`, running `facebook/mms-tts-eng` VITS) targeting the Sony PlayStation 3 Cell Broadband Engine (1 PowerPC PPE, 6 user-accessible SPEs, `215 MiB` visible XDR DRAM, Linux `ppc64`, `libspe2`).
 
 Both binaries run locally from converted weight files with no external speech or ML runtime dependencies (`cell-speak` operates directly on MMS-TTS's 38-character ASCII vocabulary without `espeak-ng`).
@@ -61,4 +63,4 @@ make SPU_CC=/path/to/spu-gcc SPU_SIZE=/path/to/spu-size \
 
 ## License
 
-MIT — Venia LLC
+[MITNC-1.0](LICENSE) (MIT + No Claude, see [the-shop/mitnc](https://github.com/the-shop/mitnc)) — Venia LLC
